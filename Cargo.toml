@@ -1,0 +1,7 @@
+[package]
+authors = ["Lucia Romano"]
+name = "caloric-flux"
+version = "1.2.0"
+edition = "2021"
+description = "Steady-state heat transfer helpers: conduction through slabs, Newtonian convection, Stefan-Boltzmann radiation and series thermal resistance."
+license = "BSD-3-Clause"
